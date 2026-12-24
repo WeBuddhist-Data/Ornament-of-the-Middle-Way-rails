@@ -11,10 +11,17 @@
             "id": "8f4b220c097b2e8e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/དབུ་མ་རྒྱན། རྩ་བ།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "དབུ་མ་རྒྱན། རྩ་བ།"
             }
           }
         ]
@@ -201,7 +208,7 @@
     "1-SOURCES/Commentaries/དབུ་མ་རྒྱན་མེ་ཏོག བཅོམ་ལྡན་རལ་གྲི།.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྒྱན་བརྗེད་བྱང་། རྒྱལ་ཚབ།.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྒྱན་དཀའ་འགྲེལ། ཀ་མ་ལ་ཤཱི་ལ།.md",
-    "1-SOURCES/Text/དབུ་མ་རྒྱན་རྩ་བ་བོད་02.md",
+    "1-SOURCES/Text/དབུ་མ་རྒྱན། རྩ་བ།.md",
     "1-SOURCES/Text/དབུ་མ་རྒྱན། རྩ་བ།.md",
     "README.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྒྱན_དཀའ་འགྲེལ_ཀ་མ་ལ་ཤཱི་ལ_བོད_02.md",
