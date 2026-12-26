@@ -2,5 +2,6 @@
   "enabledCssSnippets": [
     "footnote-kinds"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "Qomolangma-Uchen Sarchung"
 }
