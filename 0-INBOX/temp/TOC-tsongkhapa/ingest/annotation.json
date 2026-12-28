@@ -1,0 +1,283 @@
+{
+ "source_file": "0-INBOX/temp/TOC-tsongkhapa/ingest/split.md",
+ "sections": [
+  {
+   "depth": 1,
+   "heading_title": "དང་པོ་མཚན་གྱི་དོན།",
+   "body_start_line": 48,
+   "announced_in_parent": {
+    "line": 46,
+    "term": "མཚན་གྱི་དོན"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 1,
+   "heading_title": "གཉིས་པ་འགྱུར་གྱི་ཕྱག།",
+   "body_start_line": 57,
+   "announced_in_parent": {
+    "line": 46,
+    "term": "འགྱུར་གྱི་ཕྱག"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 1,
+   "heading_title": "གསུམ་པ་བསྟན་བཅོས་དངོས།",
+   "body_start_line": 59,
+   "announced_in_parent": {
+    "line": 46,
+    "term": "བསྟན་བཅོས་དངོས"
+   },
+   "restatement": "གསུམ་པ་"
+  },
+  {
+   "depth": 2,
+   "heading_title": "དང་པོ་བཤད་པ་ལ་འཇུག་པའི་བྱ་བ།",
+   "body_start_line": 59,
+   "announced_in_parent": {
+    "line": 59,
+    "term": "བཤད་པ་ལ་འཇུག་པའི་བྱ་བ"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 3,
+   "heading_title": "དང་པོ་མཆོད་པར་བརྗོད་པ།",
+   "body_start_line": 59,
+   "announced_in_parent": {
+    "line": 59,
+    "term": "མཆོད་པར་བརྗོད་པ་"
+   }
+  },
+  {
+   "depth": 3,
+   "heading_title": "གཉིས་པ་བརྩམ་པར་དམ་བཅའ་བ།",
+   "body_start_line": 65,
+   "announced_in_parent": {
+    "line": 59,
+    "term": "བརྩམ་པར་དམ་བཅའ་བ"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 2,
+   "heading_title": "གཉིས་པ་བཤད་པ་ཉིད་ཉེ་བར་དགོད་པ།",
+   "body_start_line": 73,
+   "announced_in_parent": {
+    "line": 59,
+    "term": "བཤད་པ་ཉིད་ཉེ་བར་དགོད་པ"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 3,
+   "heading_title": "དང་པོ་དབུ་མ་པའི་བདེན་པ་གཉིས་རྣམ་པར་བཞག་པ།",
+   "body_start_line": 73,
+   "announced_in_parent": {
+    "line": 73,
+    "term": "དབུ་མ་པའི་བདེན་པ་གཉིས་རྣམ་པར་བཞག་པ"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 4,
+   "heading_title": "དང་པོ་དངོས་པོ་ཐམས་ཅད་དོན་དམ་པར་རང་བཞིན་མེད་པར་བསྟན་པ།",
+   "body_start_line": 73,
+   "announced_in_parent": {
+    "line": 73,
+    "term": "དངོས་པོ་ཐམས་ཅད་དོན་དམ་པར་རང་བཞིན་མེད་པར་བསྟན་པ"
+   }
+  },
+  {
+   "depth": 5,
+   "heading_title": "དང་པོ་རང་བཞིན་མེད་པ་སྒྲུབ་པའི་སྒྲུབ་བྱེད་གཉིས་ཀྱི་གོ་རིམ།",
+   "body_start_line": 75,
+   "announced_in_parent": {
+    "line": 73,
+    "term": "རང་བཞིན་མེད་པ་སྒྲུབ་པའི་སྒྲུབ་བྱེད་གཉིས་ཀྱི་གོ་རིམ"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "དང་པོ་དད་པས་འབྲང་བ་རྣམས་རིགས་པས་མ་གྲུབ་བར་དུ་ལུང་ལ་ཡིད་མི་ཆེས་ན། ཆོས་ཀྱི་རྗེས་འབྲང་དང་ཁྱད་མེད་པར་འགྱུར་བ།",
+   "body_start_line": 77,
+   "announced_in_parent": {
+    "line": 75,
+    "term": "དད་པས་འབྲང་བ་རྣམས་རིགས་པས་མ་གྲུབ་བར་དུ་ལུང་ལ་ཡིད་མི་ཆེས་ན། ཆོས་ཀྱི་རྗེས་འབྲང་དང་ཁྱད་མེད་པར་འགྱུར་བ"
+   },
+   "restatement": "དོགས་གཅོད་དང་པོ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "གཉིས་པ་སྔོན་དུ་རིགས་པས་བསྒྲུབས་རྗེས་སུ་ལུང་གིས་བསྒྲུབས་ན། རྩོལ་བྱུང་གི་སྒྲ་མི་རྟག་པར་བྱས་པའི་རྟགས་ཀྱིས་རྗེས་སུ་རྩོལ་བྱུང་གིས་བསྒྲུབ་པ་ཡང་། རྟགས་ཡང་དག་ཏུ་འགྱུར་བ།",
+   "body_start_line": 81,
+   "announced_in_parent": {
+    "line": 75,
+    "term": "སྔོན་དུ་རིགས་པས་བསྒྲུབས་རྗེས་སུ་ལུང་གིས་བསྒྲུབས་ན"
+   },
+   "restatement": "དོགས་གཅོད་གཉིས་པ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "གསུམ་པ་དངོས་སྟོབས་ཀྱི་རིགས་པ་དང་བྲལ་བའི་ལུང་ལ་ཡིད་ཆེས་མི་ནུས་ན། ཡིད་ཆེས་ཀྱི་རྟགས་མེད་པརའགྱུར་བ།",
+   "body_start_line": 88,
+   "announced_in_parent": {
+    "line": 75,
+    "term": "དངོས་སྟོབས་ཀྱི་རིགས་པ་དང་བྲལ་བའི་ལུང་ལ་ཡིད་ཆེས་མི་ནུས་ན"
+   },
+   "restatement": "དོགས་གཅོད་གསུམ་པ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "བཞི་པ་གཅིག་ཏུ་བྲལ་གྱི་རྟགས་དངོས་སྟོབས་ཀྱི་རྟགས་སུ་ཁས་ལེན་ཤིན་ཏུ་ཟབ་པའི་བདག་མེད་ཀྱི་དོན་ཤིན་ཏུ་ལྐོག་གྱུར་མིན་པར་འགྱུར་སྙམ་པ།",
+   "body_start_line": 95,
+   "announced_in_parent": {
+    "line": 75,
+    "term": "གཅིག་ཏུ་བྲལ་གྱི་རྟགས་དངོས་སྟོབས་ཀྱི་རྟགས་སུ་ཁས་ལེན"
+   },
+   "restatement": "དོགས་གཅོད་བཞི་པ་"
+  },
+  {
+   "depth": 5,
+   "heading_title": "གཉིས་པ་ཐོག་མར་རིགས་པའི་སྒྲུབ་བྱེད།",
+   "body_start_line": 99,
+   "announced_in_parent": {
+    "line": 73,
+    "term": "ཐོག་མར་རིགས་པའི་སྒྲུབ་བྱེད"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "དང་པོ་གཅིག་དང་དུ་བྲལ་གྱི་སྦྱོར་བ་བཀོད་དེ་མདོར་བསྟན་པ།",
+   "body_start_line": 103,
+   "announced_in_parent": {
+    "line": 99,
+    "term": "གཅིག་དང་དུ་བྲལ་གྱི་སྦྱོར་བ་བཀོད་དེ་མདོར་བསྟན་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 7,
+   "heading_title": "དང་པོ་སྦྱོར་བ་འདི་ཐལ་རང་གཉིས་གང་ཡིན་བརྟགས་ན་མི་འཐད་པ།",
+   "body_start_line": 105,
+   "announced_in_parent": {
+    "line": 105,
+    "term": "སྦྱོར་བ་འདི་ཐལ་རང་གཉིས་གང་ཡིན་བརྟགས་ན་མི་འཐད་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 7,
+   "heading_title": "གཉིས་པ་བརྟགས་ཆོས་གཉིས་དགག་པ་གཉིས། གང་ཡིན་བརྟགས་ན་མི་འཐད་པ།",
+   "body_start_line": 139,
+   "announced_in_parent": {
+    "line": 105,
+    "term": "བརྟགས་ཆོས་གཉིས་དགག་པ་གཉིས། གང་ཡིན་བརྟགས་ན་མི་འཐད་པ"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 6,
+   "heading_title": "གཉིས་པ་སྦྱོང་བ་དེའི་ཚུལ་བསྒྲུབས་པས་རྒྱས་པར་བཤད་པ།",
+   "body_start_line": 145,
+   "announced_in_parent": {
+    "line": 99,
+    "term": "སྦྱོང་བ་དེའི་ཚུལ་བསྒྲུབས་པས་རྒྱས་པར་བཤད་པ"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 7,
+   "heading_title": "དང་པོ་ཕྱོགས་ཆོས་བསྒྲུབ་པ།",
+   "body_start_line": 147,
+   "announced_in_parent": {
+    "line": 145,
+    "term": "ཕྱོགས་ཆོས་བསྒྲུབ་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 8,
+   "heading_title": "དང་པོ་རྟགས་གཉིས་བསྒྲུབ་པ།",
+   "body_start_line": 147,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "རྟགས་གཉིས་བསྒྲུབ་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 9,
+   "heading_title": "དང་པོ་བདེན་པའི་གཅིག་བྲལ་སྒྲུབ་པ།",
+   "body_start_line": 147,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "བདེན་པའི་གཅིག་བྲལ་སྒྲུབ་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 10,
+   "heading_title": "དང་པོ་ཤེས་བྱ་ལ་གཅིག་དགག་པ།",
+   "body_start_line": 147,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "ཤེས་བྱ་ལ་གཅིག་དགག་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 11,
+   "heading_title": "དང་པོ་རྟག་པ།",
+   "body_start_line": 147,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "རྟག་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 12,
+   "heading_title": "དང་པོ་རྟག་པས་འབྲས་བུ་བསྐྱེད་པ་ལ་གཅིག་དགག་པ།",
+   "body_start_line": 151,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "རྟག་པས་འབྲས་བུ་བསྐྱེད་པ་ལ་གཅིག་དགག་པ་"
+   },
+   "restatement": "དང་པོ་"
+  },
+  {
+   "depth": 12,
+   "heading_title": "གཉིས་པ་རྟག་པས་འབྲས་བུ་མི་བསྐྱེད་པ་ལ་གཅིག་དགག་པ།",
+   "body_start_line": 161,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "རྟག་པས་འབྲས་བུ་མི་བསྐྱེད་པ་ལ་གཅིག་དགག་པ་"
+   },
+   "restatement": "གཉིས་པ་"
+  },
+  {
+   "depth": 12,
+   "heading_title": "གསུམ་པ་རྟག་པ་དཔྱད་པའི་གཞིར་མི་འཛིན་པའི་ཚུལ་བསྟན་པ།",
+   "body_start_line": 191,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "རྟག་པ་དཔྱད་པའི་གཞིར་མི་འཛིན་པའི་ཚུལ་བསྟན་པ"
+   },
+   "restatement": "གསུམ་པ་"
+  },
+  {
+   "depth": 11,
+   "heading_title": "གང་ཟག་འགོག་པ།",
+   "body_start_line": 210,
+   "announced_in_parent": {
+    "line": 147,
+    "term": "གང་ཟག་"
+   },
+   "restatement": "གང་ཟག་འགོག་པ་"
+  }
+ ]
+}
